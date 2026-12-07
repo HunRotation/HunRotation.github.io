@@ -29,8 +29,8 @@ I am a Master's student at KAIST's **[Music and Audio Computing Lab](https://mac
 
 I am mainly interested in:
 
-- Improving **large audio language models (LALMs)** to align with the way of human thinking.
+- Developing **large audio language models (LALMs)** that align with how humans listen and reason.
 
-- Investigating the role and effectiveness of **reasoning in LALMs** to enhance audio, speech, and music understanding.
+- Advancing **audio-grounded reasoning in LALMs** by evaluating whether models rely on acoustic cues over text priors and developing training methods to strengthen grounding.
 
-- Modeling **personalized perception of music** with LALMs to align machine understanding with human auditory experience.
+- Modeling **personalized music perception and listener preferences** with LALM-based agents.
